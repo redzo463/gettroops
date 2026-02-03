@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { supabase } from "./lib/supabase";
+import { Analytics } from "@vercel/analytics/react";
 
 // Components
 import Navbar from "./components/Navbar";
@@ -248,6 +249,7 @@ export default function App() {
       {page !== "admin" && page !== "login" && page !== "auth" && (
         <Footer setPage={setPage} />
       )}
+      <Analytics />
     </div>
   );
 }
